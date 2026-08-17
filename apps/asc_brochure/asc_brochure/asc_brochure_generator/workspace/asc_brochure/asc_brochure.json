@@ -1,0 +1,51 @@
+{
+ "charts": [],
+ "content": "[{\"id\":\"asc-header\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h5\\\"><b>ASC BROCHURE</b></span>\",\"col\":12}},{\"id\":\"asc-generator\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Brochure Generator\",\"col\":4}},{\"id\":\"asc-talents\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Talents\",\"col\":4}},{\"id\":\"asc-timetable\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Timetable\",\"col\":4}}]",
+ "creation": "2026-08-08 00:00:00",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 1,
+ "icon": "folder",
+ "idx": 0,
+ "indicator_color": "blue",
+ "is_hidden": 0,
+ "label": "ASC Brochure",
+ "links": [],
+ "modified": "2026-08-08 00:00:00",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "ASC Brochure",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 1.0,
+ "shortcuts": [
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Brochure Generator",
+   "type": "URL",
+   "url": "/app/brochure-generator"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Talents",
+   "type": "URL",
+   "url": "/app/talents-list"
+  },
+  {
+   "color": "Blue",
+   "doc_view": "List",
+   "label": "Timetable",
+   "type": "URL",
+   "url": "/app/timetable-list"
+  }
+ ],
+ "title": "ASC Brochure"
+}

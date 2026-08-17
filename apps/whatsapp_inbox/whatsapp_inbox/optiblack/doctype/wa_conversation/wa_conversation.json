@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "autoname": "hash",
+ "creation": "2026-08-02 00:00:00",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "contact_phone",
+  "linked_deal",
+  "linked_lead",
+  "last_message_at",
+  "unread_count",
+  "status"
+ ],
+ "fields": [
+  {
+   "fieldname": "contact_phone",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Contact Phone",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "linked_deal",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Linked Deal",
+   "options": "CRM Deal"
+  },
+  {
+   "fieldname": "linked_lead",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Linked Lead",
+   "options": "CRM Lead"
+  },
+  {
+   "fieldname": "last_message_at",
+   "fieldtype": "Datetime",
+   "in_list_view": 1,
+   "label": "Last Message At"
+  },
+  {
+   "default": "0",
+   "fieldname": "unread_count",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Unread Count"
+  },
+  {
+   "default": "Open",
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Open\nClosed",
+   "reqd": 1
+  }
+ ],
+ "links": [],
+ "modified": "2026-08-05 00:00:00",
+ "modified_by": "Administrator",
+ "module": "Optiblack",
+ "name": "WA Conversation",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "System Manager",
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "read": 1,
+   "role": "Sales Manager",
+   "write": 1
+  },
+  {
+   "read": 1,
+   "role": "Sales User"
+  }
+ ],
+ "sort_field": "last_message_at",
+ "sort_order": "DESC",
+ "states": []
+}

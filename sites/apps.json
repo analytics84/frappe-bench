@@ -1,0 +1,41 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.116.1"
+    },
+    "crm": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "66165cb1dae46bd02f5899baeb30f05df7b6098e",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "2.0.0-dev"
+    },
+    "whatsapp_inbox": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "4b75fe106e34dd0b43569b7e7dc707d44bd37b1d",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 3,
+        "version": "0.0.1"
+    },
+    "asc_brochure": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "10531b18a376f39dad813009945446abca3eddc7",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 4,
+        "version": "0.0.1"
+    }
+}

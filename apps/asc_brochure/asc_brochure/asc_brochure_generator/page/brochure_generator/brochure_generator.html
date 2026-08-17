@@ -1,0 +1,101 @@
+<style>
+  /* This page deliberately owns its viewport: the legacy portal was a fixed
+     application shell, rather than a long Frappe form. */
+  body:has(.asc-brochure-generator) .page-head { display: none; }
+  body:has(.asc-brochure-generator) .page-body { padding: 0; }
+  body:has(.asc-brochure-generator) .layout-main-section { border: 0; }
+  body:has(.asc-brochure-generator) .page-form,
+  body:has(.asc-brochure-generator) .page-actions { display: none; }
+  .asc-portal { position: fixed; inset: 0; z-index: 20; display: flex; overflow: hidden; color: #2a3f54; background: #f7f7f7; font: 14px "Helvetica Neue", Roboto, Arial, "Droid Sans", sans-serif; }
+  .asc-portal *, .asc-portal *::before, .asc-portal *::after { box-sizing: border-box; }
+  .asc-sidebar { flex: 0 0 225px; min-height: 100vh; overflow-y: auto; color: #ecf0f1; background: #2a3f54; }
+  .asc-brand { display: flex; align-items: center; height: 56px; padding: 10px 14px; color: #fff; font-size: 29px; font-weight: 300; text-decoration: none; }
+  .asc-brand img { width: 31px; height: 31px; margin-right: 7px; object-fit: cover; object-position: left; }
+  .asc-profile { display: flex; align-items: center; gap: 14px; padding: 22px 15px 20px; }
+  .asc-profile img { width: 64px; height: 64px; padding: 2px; object-fit: cover; background: #fff; border-radius: 50%; }
+  .asc-profile small { display: block; color: #d7dee5; font-size: 13px; }
+  .asc-profile strong { display: block; margin-top: 5px; color: #fff; font-size: 16px; font-weight: 400; }
+  .asc-menu-title { margin: 10px 16px 8px; color: #fff; font-size: 13px; font-weight: 700; text-transform: uppercase; }
+  .asc-menu, .asc-submenu { margin: 0; padding: 0; list-style: none; }
+  .asc-menu > li > a, .asc-submenu a { display: flex; align-items: center; min-height: 48px; color: #e7ecf0; text-decoration: none; }
+  .asc-menu > li > a { padding: 0 17px; font-size: 15px; font-weight: 600; border-top: 1px solid rgba(255,255,255,.035); }
+  .asc-menu > li > a:hover, .asc-menu > li > a.active { color: #fff; background: #34495e; border-right: 5px solid #1abb9c; }
+  .asc-menu .menu-icon { width: 25px; margin-right: 2px; color: #fff; font-size: 18px; text-align: center; }
+  .asc-menu .caret { margin-left: auto; font-size: 13px; }
+  .asc-submenu { padding: 4px 0 6px 38px; background: #2f455b; }
+  .asc-submenu a { position: relative; min-height: 38px; padding-left: 22px; font-size: 14px; }
+  .asc-submenu a::before { position: absolute; left: 0; width: 10px; height: 10px; content: ""; background: #425d74; border-radius: 50%; box-shadow: 0 0 0 1px #456177; }
+  .asc-submenu a.active { color: #fff; font-weight: 700; }
+  .asc-submenu a.active::after { position: absolute; top: 0; right: 0; bottom: 0; width: 5px; content: ""; background: #1abb9c; }
+  .asc-sidebar-footer { position: absolute; bottom: 0; width: 55px; height: 48px; color: #6d91b0; font-size: 24px; line-height: 48px; text-align: center; background: #213447; }
+  .asc-workspace { display: flex; flex: 1; min-width: 0; flex-direction: column; overflow: hidden; }
+  .asc-topbar { display: flex; flex: 0 0 57px; align-items: center; justify-content: space-between; padding: 0 23px 0 17px; background: #ededed; border-bottom: 1px solid #d9dfe4; }
+  .asc-topbar .hamburger { color: #55748e; font-size: 28px; line-height: 1; }
+  .asc-user { display: flex; align-items: center; gap: 8px; color: #555; font-weight: 600; }
+  .asc-user img { width: 31px; height: 31px; object-fit: cover; border-radius: 50%; }
+  .asc-content { flex: 1; min-height: 0; padding: 17px 20px; overflow: hidden; }
+  .asc-portal .page-title { height: 38px; padding: 0 0 8px; border-bottom: 1px solid #e6e9ed; }
+  .asc-portal .page-title h3 { margin: 0; color: #6d89a3; font-size: 25px; font-weight: 600; line-height: 29px; }
+  .asc-portal .x-panel { height: calc(100% - 48px); min-height: 0; margin: 10px 0 0; padding: 14px 17px; overflow: hidden; background: #fff; border: 1px solid #e6e9ed; box-shadow: 0 1px 2px rgba(0,0,0,.05); }
+  .asc-portal .x-content { height: 100%; min-height: 0; }
+  .asc-portal .portal-row { display: flex; height: 100%; min-height: 0; gap: 28px; align-items: stretch; }
+  .asc-portal .portal-col { min-width: 0; }
+  .asc-portal .portal-form-column { flex: 0 0 calc(41% - 14px); padding: 4px 4px 20px 0; overflow-y: auto; overscroll-behavior: contain; }
+  .asc-portal .portal-preview-column { display: flex; flex: 1 1 0; flex-direction: column; min-height: 0; padding-bottom: 4px; }
+  .asc-portal .form-group { display: grid; grid-template-columns: 28% 72%; align-items: center; margin: 0 0 11px; }
+  .asc-portal label { margin: 0; padding-right: 15px; font-weight: 600; text-align: right; }
+  .asc-portal .form-control { display: block; width: 100%; height: 35px; padding: 6px 12px; color: #555; background: #fff; border: 1px solid #ccc; border-radius: 0; box-shadow: inset 0 1px 1px rgba(0,0,0,.075); }
+  .asc-portal textarea.form-control { height: 138px; resize: vertical; }
+  .asc-portal .form-control:focus { outline: 0; border-color: #66afe9; box-shadow: inset 0 1px 1px rgba(0,0,0,.075), 0 0 8px rgba(102,175,233,.6); }
+  .asc-portal .form-control[readonly] { background: #f8f8f8; cursor: default; }
+  .asc-portal .portal-checkbox { width: 16px; height: 16px; margin: 0; accent-color: #26b99a; }
+  .asc-portal .partner-hint { display: block; margin-top: 6px; color: #b04a00; font-size: 12px; line-height: 16px; }
+  .asc-portal .ln-solid { height: 1px; margin: 18px 0; border-top: 1px solid #e5e5e5; }
+  .asc-portal .btn { display: inline-block; padding: 6px 12px; color: #fff; font-size: 14px; line-height: 1.42857143; border: 1px solid transparent; border-radius: 3px; cursor: pointer; }
+  .asc-portal .btn-primary { background: #337ab7; border-color: #2e6da4; } .asc-portal .btn-success { background: #26b99a; border-color: #169f85; }
+  .asc-portal .btn + .btn { margin-left: 6px; }
+  .asc-portal .preview-frame, .asc-portal .preview-loader { display: block; width: 100%; height: 100%; min-height: 0; border: 1px solid #e4e4e4; }
+  .asc-portal .preview-loader { display: flex; align-items: flex-start; justify-content: center; padding: 100px 30px 0; color: #777; text-align: center; background: #fff; }
+  .asc-portal .error { display: block; min-height: 15px; color: #f00; font-size: 12px; }
+  @media (max-width: 1024px) { .asc-sidebar { flex-basis: 190px; } .asc-content { padding: 12px; } .asc-portal .portal-row { gap: 17px; } .asc-portal .portal-form-column { flex-basis: calc(43% - 8px); } }
+  @media (max-width: 760px) { body:has(.asc-brochure-generator) { overflow: auto; } .asc-portal { position: relative; min-height: 100vh; overflow: visible; } .asc-sidebar { display: none; } .asc-workspace, .asc-content { overflow: visible; } .asc-content { padding: 12px; } .asc-portal .x-panel { height: auto; overflow: visible; } .asc-portal .portal-row { height: auto; flex-direction: column; } .asc-portal .portal-form-column { overflow: visible; } .asc-portal .portal-preview-column { height: 690px; } .asc-portal .form-group { grid-template-columns: 100%; gap: 5px; } .asc-portal label { text-align: left; } }
+</style>
+<div class="asc-portal asc-brochure-generator">
+  <aside class="asc-sidebar" aria-label="ASC Brochure navigation">
+    <a class="asc-brand" href="/app/brochure-generator"><img src="/assets/asc_brochure/images/asc-logo.png" alt="ASC">ASC</a>
+    <div class="asc-profile"><img src="/assets/asc_brochure/images/asc-logo.png" alt="ASC Australian Sports Camps"><div><small>Welcome,</small><strong>Administrator</strong></div></div>
+    <div class="asc-menu-title">General</div>
+    <ul class="asc-menu">
+      <li><a class="active" href="/app/brochure-generator"><span class="menu-icon">⌂</span>Brochures<span class="caret">⌄</span></a>
+        <ul class="asc-submenu"><li><a class="active" href="/app/brochure-generator">Brochures</a></li><li><a href="/app/talents-list">Talents</a></li><li><a href="/app/timetable-list">Timetable</a></li></ul>
+      </li>
+    </ul>
+    <div class="asc-sidebar-footer" title="Logout">⏻</div>
+  </aside>
+  <section class="asc-workspace">
+    <header class="asc-topbar"><span class="hamburger">☰</span><span class="asc-user"><img src="/assets/asc_brochure/images/asc-logo.png" alt="ASC">Administrator⌄</span></header>
+    <main class="asc-content">
+      <div class="page-title"><h3>Brochure</h3></div>
+      <div class="x-panel"><div class="x-content"><div class="portal-row">
+        <div class="portal-col portal-form-column">
+          <form id="frmPdf" class="form-horizontal form-label-left" novalidate>
+            <div class="form-group"><label for="lstCamp">Camp :</label><div><select class="form-control" id="lstCamp"><option value="">--Select Camp--</option></select><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstState">State :</label><div><input class="form-control" id="lstState" readonly><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstSports">Sports :</label><div><input class="form-control" id="lstSports" readonly><span class="error"></span></div></div>
+            <div class="form-group"><label for="chkIsPartner">Is Partner :</label><div><input type="checkbox" id="chkIsPartner" class="portal-checkbox"><span class="partner-hint" id="partnerHint"></span><span class="error"></span></div></div>
+            <div class="form-group"><label for="txtSuburb">Suburb :</label><div><input class="form-control" id="txtSuburb" readonly><span class="error"></span></div></div>
+            <div class="form-group"><label for="txtDates">Dates :</label><div><input class="form-control" id="txtDates" readonly><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstSeason">Season :</label><div><select class="form-control" id="lstSeason"><option value="">--Select Season--</option><option>Autumn</option><option>Winter</option><option>Spring</option><option>Summer</option></select><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstYear">Year :</label><div><select class="form-control" id="lstYear"><option value="">--Select Year--</option></select><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstTalent1">Talent 1 :</label><div><select class="form-control" id="lstTalent1"><option value="">--Select Talent 1--</option></select><span class="error"></span></div></div>
+            <div class="form-group"><label for="lstTalent2">Talent 2 :</label><div><select class="form-control" id="lstTalent2"><option value="">--Select Talent 2--</option></select><span class="error"></span></div></div>
+            <div class="form-group"><label for="txtVenueName">Venue Name :</label><div><input class="form-control" id="txtVenueName" readonly><span class="error"></span></div></div>
+            <div class="form-group"><label for="taVenueAddress">Venue Address :</label><div><textarea class="form-control" id="taVenueAddress" rows="8" readonly></textarea><span class="error"></span></div></div>
+            <div class="ln-solid"></div><div class="form-group"><div></div><div><button class="btn btn-primary" type="button" data-action="preview">Preview</button><button class="btn btn-success" type="button" data-action="download">Download</button></div></div>
+          </form>
+        </div>
+        <div class="portal-col portal-preview-column"><div class="preview-loader" id="loader">Select a camp to preview the brochure.</div><iframe title="Brochure PDF preview" class="preview-frame" id="iframePreview" hidden></iframe></div>
+      </div></div></div>
+    </main>
+  </section>
+</div>

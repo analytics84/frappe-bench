@@ -1,0 +1,181 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "",
+ "creation": "2026-08-08 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "camp_id",
+  "camp_name",
+  "camp_group",
+  "sport",
+  "column_break_1",
+  "state",
+  "suburb",
+  "season",
+  "year",
+  "section_break_dates",
+  "camp_date_start",
+  "camp_date_end",
+  "column_break_2",
+  "is_partner",
+  "camp_type",
+  "section_break_venue",
+  "venue_name",
+  "venue_address",
+  "section_break_meta",
+  "zoho_camp_id"
+ ],
+ "fields": [
+  {
+   "fieldname": "camp_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Camp ID",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "camp_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Camp Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "camp_group",
+   "fieldtype": "Data",
+   "label": "Camp Group"
+  },
+  {
+   "fieldname": "sport",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sport",
+   "options": "Sport"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "State",
+   "options": "ACT\nNSW\nQLD\nSA\nVIC\nWA\nTAS"
+  },
+  {
+   "fieldname": "suburb",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Suburb"
+  },
+  {
+   "fieldname": "season",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Season",
+   "options": "Autumn\nWinter\nSpring\nSummer"
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "in_standard_filter": 1,
+   "label": "Year"
+  },
+  {
+   "fieldname": "section_break_dates",
+   "fieldtype": "Section Break",
+   "label": "Dates"
+  },
+  {
+   "fieldname": "camp_date_start",
+   "fieldtype": "Date",
+   "label": "Camp Start Date"
+  },
+  {
+   "fieldname": "camp_date_end",
+   "fieldtype": "Date",
+   "label": "Camp End Date"
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_partner",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Is Partner"
+  },
+  {
+   "description": "Derived from Is Partner — do not set independently",
+   "fieldname": "camp_type",
+   "fieldtype": "Select",
+   "label": "Camp Type",
+   "options": "asc\npartner",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_venue",
+   "fieldtype": "Section Break",
+   "label": "Venue"
+  },
+  {
+   "fieldname": "venue_name",
+   "fieldtype": "Data",
+   "label": "Venue Name"
+  },
+  {
+   "fieldname": "venue_address",
+   "fieldtype": "Small Text",
+   "label": "Venue Address"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_meta",
+   "fieldtype": "Section Break",
+   "label": "Source Data"
+  },
+  {
+   "description": "Zoho camp identifier this record was imported from",
+   "fieldname": "zoho_camp_id",
+   "fieldtype": "Data",
+   "label": "Zoho Camp ID"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-08 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "Camp",
+ "naming_rule": "By script",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "camp_date_start",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "camp_name",
+ "track_changes": 1
+}

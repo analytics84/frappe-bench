@@ -1,0 +1,281 @@
+
+==================================================
+1. EXISTING OPTIBLACK / CRM LOGOS
+==================================================
+apps/crm/.github/crm_logo.png
+apps/crm/.github/logo.png
+apps/crm/.github/logo.svg
+apps/crm/crm/public/frontend/favicon.png
+apps/crm/crm/public/images/logo.png
+apps/crm/crm/public/images/logo.svg
+apps/crm/frontend/node_modules/echarts/asset/logo.png
+apps/crm/frontend/node_modules/istanbul-reports/lib/html/assets/favicon.png
+apps/crm/frontend/node_modules/leaflet-draw/docs/images/favicon.ico
+apps/crm/frontend/node_modules/leaflet/src/images/logo.svg
+apps/crm/frontend/public/favicon.png
+apps/crm/node_modules/playwright-core/lib/vite/dashboard/playwright-logo.svg
+apps/crm/node_modules/playwright-core/lib/vite/recorder/playwright-logo.svg
+apps/crm/node_modules/playwright-core/lib/vite/traceViewer/playwright-logo.svg
+apps/frappe/.github/frappe-framework-logo.svg
+apps/frappe/frappe/public/images/frappe-favicon.svg
+apps/frappe/frappe/public/images/frappe-framework-logo.png
+apps/frappe/frappe/public/images/frappe-framework-logo.svg
+apps/frappe/frappe/public/images/frappe-logo.png
+apps/frappe/node_modules/frappe-quill-image-resize/node_modules/quill/assets/favicon.png
+apps/frappe/node_modules/plyr/src/sprite/plyr-logo-vimeo.svg
+apps/frappe/node_modules/plyr/src/sprite/plyr-logo-youtube.svg
+apps/frappe/node_modules/quill/assets/favicon.png
+
+==================================================
+2. LOGO REFERENCES IN CRM
+==================================================
+apps/crm/frontend/index.html:9:    <title>Optiblack</title>
+apps/crm/frontend/index.html:11:    <meta name="apple-mobile-web-app-title" content="Optiblack" />
+apps/crm/frontend/index.html:28:      href="/assets/crm/manifest/apple-splash-2048-2732.jpg"
+apps/crm/frontend/index.html:33:      href="/assets/crm/manifest/apple-splash-2732-2048.jpg"
+apps/crm/frontend/index.html:38:      href="/assets/crm/manifest/apple-splash-1668-2388.jpg"
+apps/crm/frontend/index.html:43:      href="/assets/crm/manifest/apple-splash-2388-1668.jpg"
+apps/crm/frontend/index.html:48:      href="/assets/crm/manifest/apple-splash-1536-2048.jpg"
+apps/crm/frontend/index.html:53:      href="/assets/crm/manifest/apple-splash-2048-1536.jpg"
+apps/crm/frontend/index.html:58:      href="/assets/crm/manifest/apple-splash-1488-2266.jpg"
+apps/crm/frontend/index.html:63:      href="/assets/crm/manifest/apple-splash-2266-1488.jpg"
+apps/crm/frontend/index.html:68:      href="/assets/crm/manifest/apple-splash-1640-2360.jpg"
+apps/crm/frontend/index.html:73:      href="/assets/crm/manifest/apple-splash-2360-1640.jpg"
+apps/crm/frontend/index.html:78:      href="/assets/crm/manifest/apple-splash-1668-2224.jpg"
+apps/crm/frontend/index.html:83:      href="/assets/crm/manifest/apple-splash-2224-1668.jpg"
+apps/crm/frontend/index.html:88:      href="/assets/crm/manifest/apple-splash-1620-2160.jpg"
+apps/crm/frontend/index.html:93:      href="/assets/crm/manifest/apple-splash-2160-1620.jpg"
+apps/crm/frontend/index.html:98:      href="/assets/crm/manifest/apple-splash-1290-2796.jpg"
+apps/crm/frontend/index.html:103:      href="/assets/crm/manifest/apple-splash-2796-1290.jpg"
+apps/crm/frontend/index.html:108:      href="/assets/crm/manifest/apple-splash-1179-2556.jpg"
+apps/crm/frontend/index.html:113:      href="/assets/crm/manifest/apple-splash-2556-1179.jpg"
+apps/crm/frontend/index.html:118:      href="/assets/crm/manifest/apple-splash-1284-2778.jpg"
+apps/crm/frontend/index.html:123:      href="/assets/crm/manifest/apple-splash-2778-1284.jpg"
+apps/crm/frontend/index.html:128:      href="/assets/crm/manifest/apple-splash-1170-2532.jpg"
+apps/crm/frontend/index.html:133:      href="/assets/crm/manifest/apple-splash-2532-1170.jpg"
+apps/crm/frontend/index.html:138:      href="/assets/crm/manifest/apple-splash-1125-2436.jpg"
+apps/crm/frontend/index.html:143:      href="/assets/crm/manifest/apple-splash-2436-1125.jpg"
+apps/crm/frontend/index.html:148:      href="/assets/crm/manifest/apple-splash-1242-2688.jpg"
+apps/crm/frontend/index.html:153:      href="/assets/crm/manifest/apple-splash-2688-1242.jpg"
+apps/crm/frontend/index.html:158:      href="/assets/crm/manifest/apple-splash-828-1792.jpg"
+apps/crm/frontend/index.html:163:      href="/assets/crm/manifest/apple-splash-1792-828.jpg"
+apps/crm/frontend/index.html:168:      href="/assets/crm/manifest/apple-splash-1242-2208.jpg"
+apps/crm/frontend/index.html:173:      href="/assets/crm/manifest/apple-splash-2208-1242.jpg"
+apps/crm/frontend/index.html:178:      href="/assets/crm/manifest/apple-splash-750-1334.jpg"
+apps/crm/frontend/index.html:183:      href="/assets/crm/manifest/apple-splash-1334-750.jpg"
+apps/crm/frontend/index.html:188:      href="/assets/crm/manifest/apple-splash-640-1136.jpg"
+apps/crm/frontend/index.html:193:      href="/assets/crm/manifest/apple-splash-1136-640.jpg"
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:26:import LoadingIndicator from '../../src/components/LoadingIndicator.vue'
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:55:  loading: false,
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:59:  loadingText: 'Loading...',
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:167:  () => !props.loading && !suggestions.value.length && !showCreateOption.value,
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:369:              v-if="loading"
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:370:              data-slot="loading"
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:373:              <LoadingIndicator class="size-4" />
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/MultiEmailInput.vue:374:              <span>{{ loadingText }}</span>
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/types.ts:55:  /** Replaces the results with a loading state. */
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/types.ts:56:  loading?: boolean
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/types.ts:67:  /** Shown beside the spinner while `loading`. */
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/types.ts:68:  loadingText?: string
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/stories/AsyncSuggestions.vue:22:const loading = ref(false)
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/stories/AsyncSuggestions.vue:27:  loading.value = true
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/stories/AsyncSuggestions.vue:37:    loading.value = false
+apps/crm/frontend/node_modules/frappe-ui/experimental/MultiEmailInput/stories/AsyncSuggestions.vue:49:      :loading="loading"
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:32:                <div v-if="showFileSelector && !uploading" class="w-4/5 lg:w-2/5 text-center">
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:50:                <div v-else-if="showFileSelector && uploading" class="w-4/5 lg:w-2/5 bg-surface-base border rounded-md p-2">
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:53:                            {{ uploadingdFile.name }}
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:169:const uploading = ref(false)
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:170:const uploadingdFile = ref<any | null>(null)
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:209:    uploadingdFile.value = file
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:213:        uploading.value = true
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:222:        uploading.value = false
+apps/crm/frontend/node_modules/frappe-ui/frappe/DataImport/UploadStep.vue:228:        uploading.value = false
+apps/crm/frontend/node_modules/frappe-ui/frappe/Link/Link.vue:17:      :loading="options.loading && !options.data"
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/js/icons.js:143:import LogOut from "~icons/lucide/log-out"
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/js/icons.js:331:  "log-out": LogOut,
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/js/icons.js:516:  "log-out": LogOut,
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/index.js:6:export { default as DriveLogo } from './components/DriveLogo.vue'
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:129:                v-if="tree.loading"
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:132:                <LoadingIndicator class="w-4.5" />
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:201:            :loading="move.loading"
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:225:  LoadingIndicator,
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:319:      tree.loading = false
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/MoveDialog.vue:345:    tree.loading = true
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/AppSwitcher.vue:14:    logo: string
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/AppSwitcher.vue:39:            :src="app.logo"
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/ShareDialog.vue:165:            <LoadingIndicator class="w-7 h-auto text-ink-gray-7 mx-auto" />
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/ShareDialog.vue:197:  LoadingIndicator,
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/RenameDialog.vue:11:          disabled: !newTitle || newTitle === entity.title || rename.loading,
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/InfoDialog.vue:74:      <LoadingIndicator v-if="!getGeneralAccess.data?.type" class="size-4 mx-auto my-1" />
+apps/crm/frontend/node_modules/frappe-ui/frappe/drive/components/InfoDialog.vue:136:  LoadingIndicator,
+apps/crm/frontend/node_modules/frappe-ui/frappe/Onboarding/OnboardingSteps.vue:3:    <component :is="logo" class="size-10 shrink-0 rounded mb-4" />
+apps/crm/frontend/node_modules/frappe-ui/frappe/Onboarding/OnboardingSteps.vue:93:  logo: {
+apps/crm/frontend/node_modules/frappe-ui/frappe/Onboarding/IntermediateStepModal.vue:43:  dialogOptions: {
+apps/crm/frontend/node_modules/frappe-ui/frappe/Onboarding/IntermediateStepModal.vue:52:  if (props.dialogOptions && Object.keys(props.dialogOptions).length) {
+apps/crm/frontend/node_modules/frappe-ui/frappe/Onboarding/IntermediateStepModal.vue:53:    return props.dialogOptions
+apps/crm/frontend/node_modules/frappe-ui/frappe/Help/HelpModal.vue:31:        :logo="logo"
+apps/crm/frontend/node_modules/frappe-ui/frappe/Help/HelpModal.vue:79:  logo: {
+apps/crm/frontend/node_modules/frappe-ui/vitepress/components/Navbar.vue:20:const logo = computed(() => theme.value.logo ?? '')
+apps/crm/frontend/node_modules/frappe-ui/vitepress/components/Navbar.vue:47:        v-if="logo || name"
+apps/crm/frontend/node_modules/frappe-ui/vitepress/components/Navbar.vue:52:          v-if="logo"
+apps/crm/frontend/node_modules/frappe-ui/vitepress/components/Navbar.vue:53:          :src="withBase(logo)"
+apps/crm/frontend/node_modules/frappe-ui/vitepress/components/Docs/Sidebar.vue:34:        <!-- px-3 + the items' own pl-2 lands the labels on the navbar logo's
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:38:  logo?: string
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:60:// changed. reloading" full reload.
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:68:// `docs:dev` printing "optimized dependencies changed. reloading" and doing a
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:119:    logo,
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:156:      logo,
+apps/crm/frontend/node_modules/frappe-ui/vitepress/index.node.ts:188:      // "optimized dependencies changed. reloading" full reload (~40s cold).
+apps/crm/frontend/node_modules/frappe-ui/node_modules/unplugin-icons/dist/resolver.js:128:	"logos",
+apps/crm/frontend/node_modules/frappe-ui/node_modules/unplugin-icons/dist/resolver.js:199:	"streamline-logos",
+apps/crm/frontend/node_modules/frappe-ui/node_modules/@iconify/utils/lib/loader/node-loaders.d.ts:3: * @returns A {@link CustomIconLoader} for loading icons from a directory
+apps/crm/frontend/node_modules/frappe-ui/node_modules/@iconify/utils/lib/loader/node-loaders.js:5:* @returns A {@link CustomIconLoader} for loading icons from a directory
+apps/crm/frontend/node_modules/frappe-ui/node_modules/@iconify/utils/lib/icon/name.d.ts:16: * Used when loading icons from Iconify API due to project naming convension.
+apps/crm/frontend/node_modules/frappe-ui/node_modules/@iconify/utils/lib/icon/name.js:4:* Used when loading icons from Iconify API due to project naming convension.
+apps/crm/frontend/node_modules/frappe-ui/vite/barrelImports.js:15: * "optimized dependencies changed. reloading" round trip.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/content-paste/paste-image-controller.test.ts:4: * Regression test for paste-HTML-with-image not uploading (handoff fix #2).
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/content-paste/content-paste-extension.ts:37:  /** Upload function used for re-uploading pasted images. */
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/video/video-config.ts:9: * and held in memory (fix F2). Everything else (the upload pipeline, loading
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/video/video-extension.ts:105:      loading: {
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/iframe/IframeNodeView.vue:169:          loading="lazy"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/iframe/IframeNodeView.vue:207:            <div class="text-sm">Loading embed…</div>
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/iframe/iframe-extension.ts:161:        loading: 'lazy',
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/attachment/attachment-extension.ts:133:        loading: {
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/attachment/attachment-engine.ts:6: * the file, insert a loading placeholder, upload via the shared upload function,
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/attachment/attachment-engine.ts:159:    // only sets `src`, clears `loading`/`error`.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-viewer/collectImages.ts:12: * nodes still `loading`, and nodes in an `error` state. This keeps the viewer's
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-viewer/collectImages.ts:24:    if (node.attrs.loading) return true
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-upload-engine.ts:7: * owns the loading-placeholder lifecycle, the upload promise chain, and the
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-upload-state.ts:5: * loading preview (`getLocalFile`) without importing the whole upload pipeline.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-upload-state.ts:29:/** uploadId -> staged local file. Read by node views for the loading preview. */
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/upload-id.ts:4: * The id is stamped onto the loading placeholder node so the async upload
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.ts:116:      // Skip the plugin's transient `loading` dispatch (empty items) so the
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.ts:118:      const loading = (props as SuggestionProps & { loading?: boolean }).loading
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.ts:119:      if (!loading) renderer.updateProps(props)
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-node-ops.ts:72:/** Insert the loading placeholder node for an in-flight upload. */
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-node-ops.ts:84:    loading: true,
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-node-ops.ts:105:/** Remove a loading placeholder after user cancellation. */
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-node-ops.ts:136:      loading: false,
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-node-ops.ts:157:      loading: false,
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-plugin.ts:83:     * inserted nodes that have a `src` but no dimensions and are not loading.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-plugin.ts:98:          !node.attrs.loading
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/media-upload-types.ts:100:/** Insert vs. replace placement of the loading placeholder node. */
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.test.ts:121:  it('keeps previous items during a transient loading update', () => {
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.test.ts:126:    api.onUpdate(makeProps({ items: [], loading: true } as never))
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/shared/suggestion-renderer.test.ts:130:    api.onUpdate(makeProps({ items: [{ label: 'b' }], loading: false } as never))
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupGridCell.vue:6:      v-if="item.status !== 'uploading'"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupGridCell.vue:36:      :class="item.status === 'uploading' && 'opacity-40'"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupGridCell.vue:78:      v-if="item.status === 'uploading'"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:38:  status?: 'idle' | 'uploading' | 'uploaded' | 'failed'
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:70: *  - `try/finally` resets `uploading` even on throw.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:79:  const uploading = ref(false)
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:194:    item.status = 'uploading'
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:226:    uploading.value = true
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:239:      uploading.value = false
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:244:   * Build the final ordered image list, uploading staged files and mapping each
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:294:    uploading.value = true
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:301:      uploading.value = false
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/useImageGroupDialog.ts:312:    uploading,
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:72:        <div v-if="dialog.uploading.value">
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:74:            Uploading {{ dialog.uploadedCount.value }} of
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:94:          {{ dialog.uploading.value ? 'Cancel uploads' : 'Cancel' }}
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:100:          :loading="dialog.uploading.value"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:109:          :loading="dialog.uploading.value"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image-group/ImageGroupUploadDialog.vue:119:          :loading="dialog.uploading.value"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image/image-engine.ts:7: * so the node view can show a loading placeholder. All upload/queue/find/
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/extensions/image/image-extension.ts:93:      loading: {
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:24:const isLoading = computed(() => Boolean(props.node.attrs.loading))
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:42:// Plain link is non-interactive while a chip is loading/errored.
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:43:const isLink = computed(() => isUploaded.value && !isLoading.value)
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:70:        v-if="isLoading"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:89:      <span v-if="isLoading && percent > 0" class="shrink-0 text-ink-gray-5">
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/AttachmentNodeView.vue:95:      v-if="isLoading && isEditable"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/MediaNodeView.vue:231:        v-if="isUploaded || fileContent || node.attrs.loading"
+apps/crm/frontend/node_modules/frappe-ui/src/molecules/editor/components/MediaNodeView.vue:318:          v-if="node.attrs.loading"
+apps/crm/frontend/node_modules/frappe-ui/src/resources/listResource.js:275:      if ((out.list.loading || !out.list.fetched) && data) {
+apps/crm/frontend/node_modules/frappe-ui/src/resources/documentResource.js:281:    if ((out.get.loading || !out.get.fetched) && data) {
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.test.ts:16:    expect(resource.loading).toBe(true)
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.test.ts:21:    expect(resource.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.d.ts:10:  loading: boolean
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:41:    loading: false,
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:69:    out.loading = true
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:131:    out.loading = false
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:153:    out.loading = false
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:161:    out.loading = false
+apps/crm/frontend/node_modules/frappe-ui/src/resources/resources.js:210:      if ((out.loading || !out.fetched) && data) {
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useList/useList.test.ts:43:    expect(users.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useList/useList.test.ts:247:    await waitUntilValueChanges(() => offlineUsers.loading)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useList/useList.ts:108:      (out.loading || !out.isFinished || !allData.value || error.value)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useList/useList.ts:231:    loading: isFetching,
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:87:    isLoading: (name: string, method: string) => boolean
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:115:    isLoading: (name: string, method: string) => {
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:117:        runDocMethod.loading &&
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:136:    isLoading: (method: string) => boolean
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:164:    isLoading: (method: string) => {
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.ts:166:        runMethod.loading && url.value === `/api/v2/method/${doctype}/${method}`
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:21:    await waitUntilValueChanges(() => user.insert.loading, false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:22:    expect(user.insert.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:44:    await waitUntilValueChanges(() => user.delete.loading)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:45:    expect(user.delete.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:68:    await waitUntilValueChanges(() => user.runDocMethod.loading)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useDoctype/useDoctype.test.ts:69:    expect(user.runDocMethod.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.ts:185:      (out.loading ||
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.ts:213:    loading: isFetching,
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:30:    expect(ping.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:39:    expect(ping.loading).toBe(true)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:42:    await waitUntilValueChanges(() => ping.loading)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:48:    expect(ping.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:62:    await waitUntilValueChanges(() => errorCall.loading)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:64:    expect(errorCall.loading).toBe(false)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:168:    expect(call.loading).toBe(true)
+apps/crm/frontend/node_modules/frappe-ui/src/data-fetching/useCall/useCall.test.ts:228:    await waitUntilValueChanges(() => offlineCall.loading)
+
+==================================================
+3. FRAPPE LOADING / SPLASH FILES
+==================================================
+apps/frappe/frappe/www/apps.html:15:				<div class="app-logo app-name-cls" app-name="{{ app.name }}" app-route="{{ app.route }}">
+apps/frappe/frappe/www/apps.css:53:.app-logo {
+apps/frappe/frappe/www/apps.css:65:.app-icon:hover .app-logo {
+apps/frappe/frappe/www/login.html:59:	<img class="app-logo" src="{{ logo }}">
+apps/frappe/frappe/www/app.html:37:		{% include "templates/includes/splash_screen.html" %}
+apps/frappe/frappe/public/dist/css/desk.bundle.LN3JQYRT.css:16892:.app-logo {
+apps/frappe/frappe/public/dist/css/desk.bundle.LN3JQYRT.css:16895:.app-logo h4 {
+apps/frappe/frappe/public/dist/js/desk.bundle.FOKSGUBX.js:45020:					class="app-logo"
+apps/frappe/frappe/public/dist/js/desk.bundle.FOKSGUBX.js:45021:					src="{{ frappe.boot.app_logo_url }}"
+apps/frappe/frappe/public/dist/js/desk.bundle.FOKSGUBX.js:52800:        $(".splash").remove();
+apps/frappe/frappe/public/dist/css-rtl/desk.bundle.J7XLIHEI.css:16892:.app-logo {
+apps/frappe/frappe/public/dist/css-rtl/desk.bundle.J7XLIHEI.css:16895:.app-logo h4 {
+apps/frappe/frappe/public/js/frappe/ui/toolbar/navbar.html:6:					class="app-logo"
+apps/frappe/frappe/public/js/frappe/ui/toolbar/navbar.html:7:					src="{{ frappe.boot.app_logo_url }}"
+apps/frappe/frappe/public/js/frappe/desk.js:356:			$(".splash").remove();
+apps/frappe/frappe/public/scss/desk/global.scss:595:.app-logo {
+apps/frappe/frappe/templates/emails/standard.html:21:									src="{{ brand_logo or '/assets/frappe/images/frappe-framework-logo.png' }}"
+apps/frappe/frappe/templates/includes/splash_screen.html:1:<div class="centered splash">
+apps/frappe/frappe/templates/includes/splash_screen.html:2:	<img src="{{ splash_image or "/assets/frappe/images/frappe-framework-logo.png" }}"
+apps/frappe/frappe/templates/includes/login/login.js:230:				document.body.innerHTML = `{% include "templates/includes/splash_screen.html" %}`;
+
+==================================================
+4. WHATSAPP APP LOGO CONFIGURATION
+==================================================
+14:# add_to_apps_screen = [
+17:# 		"logo": "/assets/whatsapp_inbox/logo.png",
+28:app_include_css = "/assets/whatsapp_inbox/css/whatsapp_inbox.css"
+29:# app_include_js = "/assets/whatsapp_inbox/js/whatsapp_inbox.js"
+258:app_logo_url = (
+263:add_to_apps_screen = [
+266:        "logo": (
+276:brand_html = """
+290:    "favicon": (
+
+==================================================
+5. CHECK CONFIGURED WHATSAPP LOGO FILES
+==================================================
+
+==================================================
+6. APPS PAGE SOURCE / LOGO REFERENCES
+==================================================
+apps/frappe/frappe/www/apps.html:10:		<div class="title">{{ _('Select an app to continue') }}</div>
+
+==================================================
+INSPECTION COMPLETE — NO FILES CHANGED
+==================================================

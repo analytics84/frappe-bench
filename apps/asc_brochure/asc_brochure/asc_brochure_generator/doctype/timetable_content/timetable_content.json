@@ -1,0 +1,108 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "format:{suburb}-{sport}-{state}",
+ "creation": "2026-08-08 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "suburb",
+  "state",
+  "sport",
+  "column_break_1",
+  "camp_overview",
+  "camp_abilities",
+  "section_break_1",
+  "sample_day",
+  "time_data"
+ ],
+ "fields": [
+  {
+   "fieldname": "suburb",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Suburb",
+   "reqd": 1
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "State",
+   "options": "ACT\nNSW\nQLD\nSA\nVIC\nWA\nTAS",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sport",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sport",
+   "options": "Sport",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "General overview paragraph for this suburb/sport/state combination",
+   "fieldname": "camp_overview",
+   "fieldtype": "Text",
+   "label": "Camp Overview"
+  },
+  {
+   "description": "Description of participant abilities/skill levels catered for",
+   "fieldname": "camp_abilities",
+   "fieldtype": "Text",
+   "label": "Camp Abilities"
+  },
+  {
+   "fieldname": "section_break_1",
+   "fieldtype": "Section Break",
+   "label": "Schedule"
+  },
+  {
+   "description": "Bullet-point run sheet for a typical camp day",
+   "fieldname": "sample_day",
+   "fieldtype": "Text",
+   "label": "Sample Day"
+  },
+  {
+   "description": "Free-text description of daily run times",
+   "fieldname": "time_data",
+   "fieldtype": "Text",
+   "label": "Time Data"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-08 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "Timetable Content",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "suburb",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

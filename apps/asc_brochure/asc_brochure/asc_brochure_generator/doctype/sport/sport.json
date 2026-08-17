@@ -1,0 +1,98 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:sport_name",
+ "creation": "2026-08-08 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "sport_name",
+  "sport_key",
+  "template_slug",
+  "column_break_1",
+  "has_standard_template",
+  "has_partner_template",
+  "color_hex",
+  "icon"
+ ],
+ "fields": [
+  {
+   "fieldname": "sport_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sport Name",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "description": "Legacy key used by the old portal (e.g. \"AFL\", \"Bike & Kayak\")",
+   "fieldname": "sport_key",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Sport Key",
+   "unique": 1
+  },
+  {
+   "description": "Base filename (without .html / partner_ prefix) used to find the brochure template, e.g. \"tennis\", \"bike_&_kayak\"",
+   "fieldname": "template_slug",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Template Slug",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_standard_template",
+   "fieldtype": "Check",
+   "label": "Has Standard Template"
+  },
+  {
+   "default": "0",
+   "fieldname": "has_partner_template",
+   "fieldtype": "Check",
+   "label": "Has Partner Template"
+  },
+  {
+   "fieldname": "color_hex",
+   "fieldtype": "Data",
+   "label": "Color Hex"
+  },
+  {
+   "fieldname": "icon",
+   "fieldtype": "Data",
+   "label": "Icon"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-08 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "Sport",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "sport_name",
+ "sort_order": "ASC",
+ "states": [],
+ "track_changes": 1
+}

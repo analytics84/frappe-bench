@@ -1,0 +1,233 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "ASC-BRC-.#####",
+ "creation": "2026-08-08 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "camp",
+  "brochure_status",
+  "column_break_1",
+  "camp_type",
+  "is_partner",
+  "section_break_camp",
+  "state",
+  "suburb",
+  "sport",
+  "column_break_2",
+  "season",
+  "year",
+  "camp_date_start",
+  "camp_date_end",
+  "section_break_venue",
+  "venue_name",
+  "venue_address",
+  "section_break_talents",
+  "talent_1",
+  "talent_2",
+  "section_break_toggles",
+  "show_timetable",
+  "show_talents",
+  "column_break_3",
+  "show_venue_map",
+  "section_break_output",
+  "generated_pdf",
+  "brochure_preview"
+ ],
+ "fields": [
+  {
+   "fieldname": "camp",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Camp",
+   "options": "Camp",
+   "reqd": 1
+  },
+  {
+   "default": "Draft",
+   "fieldname": "brochure_status",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Status",
+   "options": "Draft\nPreview\nGenerated",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "camp_type",
+   "fieldtype": "Data",
+   "label": "Camp Type",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_partner",
+   "fieldtype": "Check",
+   "label": "Is Partner"
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_camp",
+   "fieldtype": "Section Break",
+   "label": "Camp Details (auto-filled)"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "label": "State",
+   "read_only": 1
+  },
+  {
+   "fieldname": "suburb",
+   "fieldtype": "Data",
+   "label": "Suburb",
+   "read_only": 1
+  },
+  {
+   "fieldname": "sport",
+   "fieldtype": "Link",
+   "label": "Sport",
+   "options": "Sport",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_2",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "season",
+   "fieldtype": "Data",
+   "label": "Season",
+   "read_only": 1
+  },
+  {
+   "fieldname": "year",
+   "fieldtype": "Int",
+   "label": "Year",
+   "read_only": 1
+  },
+  {
+   "fieldname": "camp_date_start",
+   "fieldtype": "Date",
+   "label": "Camp Start Date",
+   "read_only": 1
+  },
+  {
+   "fieldname": "camp_date_end",
+   "fieldtype": "Date",
+   "label": "Camp End Date",
+   "read_only": 1
+  },
+  {
+   "collapsible": 1,
+   "fieldname": "section_break_venue",
+   "fieldtype": "Section Break",
+   "label": "Venue (auto-filled)"
+  },
+  {
+   "fieldname": "venue_name",
+   "fieldtype": "Data",
+   "label": "Venue Name",
+   "read_only": 1
+  },
+  {
+   "fieldname": "venue_address",
+   "fieldtype": "Small Text",
+   "label": "Venue Address",
+   "read_only": 1
+  },
+  {
+   "fieldname": "section_break_talents",
+   "fieldtype": "Section Break",
+   "label": "Talents"
+  },
+  {
+   "fieldname": "talent_1",
+   "fieldtype": "Link",
+   "label": "Talent 1",
+   "options": "Talent"
+  },
+  {
+   "fieldname": "talent_2",
+   "fieldtype": "Link",
+   "label": "Talent 2",
+   "options": "Talent"
+  },
+  {
+   "fieldname": "section_break_toggles",
+   "fieldtype": "Section Break",
+   "label": "Sections to Include"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_timetable",
+   "fieldtype": "Check",
+   "label": "Show Timetable"
+  },
+  {
+   "default": "1",
+   "fieldname": "show_talents",
+   "fieldtype": "Check",
+   "label": "Show Talents"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "show_venue_map",
+   "fieldtype": "Check",
+   "label": "Show Venue Map"
+  },
+  {
+   "fieldname": "section_break_output",
+   "fieldtype": "Section Break",
+   "label": "Preview & Output"
+  },
+  {
+   "fieldname": "generated_pdf",
+   "fieldtype": "Attach",
+   "label": "Generated PDF",
+   "read_only": 1
+  },
+  {
+   "fieldname": "brochure_preview",
+   "fieldtype": "HTML",
+   "label": "Live Preview",
+   "options": "<div id=\"brochure-preview-wrapper\"><p class=\"brochure-preview-loader text-muted\">Select a Camp and save to preview the brochure.</p></div>"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-08 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "Brochure",
+ "naming_rule": "Expression (old style)",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "track_changes": 1
+}

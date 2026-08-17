@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "frappe-bench",
+      "runtimeExecutable": "bench",
+      "runtimeArgs": ["start"],
+      "port": 8000,
+      "url": "http://crm.localhost:8000"
+    }
+  ]
+}

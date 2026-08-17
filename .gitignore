@@ -1,0 +1,23 @@
+# Block all virtual environments and node modules anywhere in the bench
+**/env/
+**/node_modules/
+**/.env
+**/.DS_Store
+
+# Ignore passwords, DB credentials, and site configs
+sites/common_site_config.json
+sites/*/site_config.json
+sites/*/private/
+sites/*/locks/
+
+# Ignore logs and database backups
+**/logs/
+archived_sites/
+*.sql
+*.tar
+*.tgz
+*.gz
+
+# Ignore Python caches anywhere
+*.pyc
+**/__pycache__/

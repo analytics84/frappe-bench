@@ -1,0 +1,103 @@
+.optiblack-crm-wa-button {
+    position: fixed;
+    top: 72px;
+    right: 24px;
+    z-index: 10050;
+
+    min-width: 132px;
+    height: 42px;
+    padding: 0 16px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    border: 1px solid #18bd5b;
+    border-radius: 999px;
+    background: #20c968;
+    color: #ffffff;
+
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    letter-spacing: 0.01em;
+
+    cursor: pointer;
+    box-shadow:
+        0 6px 18px rgba(24, 189, 91, 0.22),
+        0 2px 5px rgba(20, 30, 40, 0.08);
+
+    transition:
+        transform 0.15s ease,
+        background 0.15s ease,
+        box-shadow 0.15s ease;
+}
+
+.optiblack-crm-wa-button:hover {
+    transform: translateY(-1px);
+    background: #17b85a;
+    box-shadow:
+        0 9px 22px rgba(24, 189, 91, 0.27),
+        0 2px 6px rgba(20, 30, 40, 0.1);
+}
+
+.optiblack-crm-wa-button:disabled {
+    cursor: wait;
+    opacity: 0.75;
+}
+
+.optiblack-wa-icon {
+    width: 18px;
+    height: 18px;
+    display: inline-flex;
+}
+
+.optiblack-wa-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.optiblack-wa-unread {
+    min-width: 18px;
+    height: 18px;
+    padding: 0 5px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 999px;
+    background: #ffffff;
+    color: #15984b;
+
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.optiblack-wa-unread[hidden] {
+    display: none;
+}
+
+.optiblack-wa-spinner {
+    width: 15px;
+    height: 15px;
+    border: 2px solid rgba(255,255,255,0.45);
+    border-top-color: #ffffff;
+    border-radius: 50%;
+    animation: optiblack-wa-spin 0.75s linear infinite;
+}
+
+@keyframes optiblack-wa-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 700px) {
+    .optiblack-crm-wa-button {
+        top: auto;
+        right: 16px;
+        bottom: 22px;
+    }
+}

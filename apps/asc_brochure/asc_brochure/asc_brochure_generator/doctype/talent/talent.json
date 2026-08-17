@@ -1,0 +1,91 @@
+{
+ "actions": [],
+ "allow_rename": 0,
+ "autoname": "hash",
+ "creation": "2026-08-08 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "talent_name",
+  "sport",
+  "active",
+  "headshot",
+  "column_break_1",
+  "bio",
+  "bio_short"
+ ],
+ "fields": [
+  {
+   "fieldname": "talent_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Talent Name",
+   "reqd": 1
+  },
+  {
+   "fieldname": "sport",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Sport",
+   "options": "Sport"
+  },
+  {
+   "default": "1",
+   "fieldname": "active",
+   "fieldtype": "Check",
+   "in_list_view": 1,
+   "label": "Active"
+  },
+  {
+   "fieldname": "headshot",
+   "fieldtype": "Attach Image",
+   "label": "Headshot"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "description": "Full biography, used in the single-talent (1 column) brochure layout",
+   "fieldname": "bio",
+   "fieldtype": "Text",
+   "label": "Bio (Full)"
+  },
+  {
+   "description": "Shorter biography, used when two talents share the brochure (2 column layout)",
+   "fieldname": "bio_short",
+   "fieldtype": "Text",
+   "label": "Bio (Short)"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-08 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "ASC Brochure Generator",
+ "name": "Talent",
+ "naming_rule": "Random",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "sort_field": "talent_name",
+ "sort_order": "ASC",
+ "states": [],
+ "title_field": "talent_name",
+ "track_changes": 1
+}

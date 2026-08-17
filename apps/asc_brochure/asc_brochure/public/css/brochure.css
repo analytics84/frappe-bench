@@ -1,0 +1,101 @@
+.brochure-toggle-slider {
+	appearance: none;
+	-webkit-appearance: none;
+	width: 40px;
+	height: 22px;
+	background: var(--gray-300, #ccc);
+	border-radius: 22px;
+	cursor: pointer;
+	transition: background 0.15s ease-in-out;
+	position: relative;
+	vertical-align: middle;
+	margin: 0;
+}
+
+.brochure-toggle-slider:checked {
+	background: var(--primary, #1a73e8);
+}
+
+.brochure-toggle-slider::before {
+	content: "";
+	position: absolute;
+	width: 18px;
+	height: 18px;
+	border-radius: 50%;
+	background: #fff;
+	top: 2px;
+	left: 2px;
+	transition: left 0.15s ease-in-out;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+.brochure-toggle-slider:checked::before {
+	left: 20px;
+}
+
+#brochure-preview-wrapper {
+	border: 1px solid var(--border-color, #e0e0e0);
+	border-radius: 6px;
+	overflow: hidden;
+	background: var(--fg-color, #fafafa);
+}
+
+#brochure-preview-wrapper iframe {
+	width: 100%;
+	min-height: 775px;
+	border: none;
+	display: block;
+}
+
+#brochure-preview-wrapper .brochure-preview-loader {
+	text-align: center;
+	padding-top: 100px;
+	color: var(--text-muted, #888);
+}
+
+/* Force hide default checkbox appearance */
+.frappe-control[data-fieldname="show_timetable"] input[type=checkbox],
+.frappe-control[data-fieldname="show_talents"] input[type=checkbox],
+.frappe-control[data-fieldname="show_venue_map"] input[type=checkbox],
+.frappe-control[data-fieldname="is_partner"] input[type=checkbox] {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 40px;
+    height: 22px;
+    background: #ccc;
+    border-radius: 22px;
+    cursor: pointer;
+    position: relative;
+    transition: background 0.2s;
+    vertical-align: middle;
+}
+
+.frappe-control[data-fieldname="show_timetable"] input[type=checkbox]:checked,
+.frappe-control[data-fieldname="show_talents"] input[type=checkbox]:checked,
+.frappe-control[data-fieldname="show_venue_map"] input[type=checkbox]:checked,
+.frappe-control[data-fieldname="is_partner"] input[type=checkbox]:checked {
+    background: #2490ef;
+}
+
+.frappe-control[data-fieldname="show_timetable"] input[type=checkbox]::before,
+.frappe-control[data-fieldname="show_talents"] input[type=checkbox]::before,
+.frappe-control[data-fieldname="show_venue_map"] input[type=checkbox]::before,
+.frappe-control[data-fieldname="is_partner"] input[type=checkbox]::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: white;
+    top: 2px;
+    left: 2px;
+    transition: left 0.2s;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
+
+.frappe-control[data-fieldname="show_timetable"] input[type=checkbox]:checked::before,
+.frappe-control[data-fieldname="show_talents"] input[type=checkbox]:checked::before,
+.frappe-control[data-fieldname="show_venue_map"] input[type=checkbox]:checked::before,
+.frappe-control[data-fieldname="is_partner"] input[type=checkbox]:checked::before {
+    left: 20px;
+}

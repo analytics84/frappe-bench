@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bench --version)",
+      "Bash(grep -A 30 \"CREATE TABLE \\\\`zoho_venues_booked\\\\`\" \"/Users/himanshujoshi/.claude/projects/-Users-himanshujoshi-Desktop-frappe-frappe-bench/01117cca-5655-4996-920a-cd70a0b2d03a/tool-results/boqz69qwb.txt\")",
+      "Bash(grep -A 30 \"CREATE TABLE \\\\`camp_group\\\\`\" \"/Users/himanshujoshi/.claude/projects/-Users-himanshujoshi-Desktop-frappe-frappe-bench/01117cca-5655-4996-920a-cd70a0b2d03a/tool-results/boqz69qwb.txt\")",
+      "Bash(python3 -c \"import weasyprint\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\({k:\\('***' if 'pass' in k.lower\\(\\) else v\\) for k,v in d.items\\(\\)}\\)\")"
+    ]
+  }
+}
