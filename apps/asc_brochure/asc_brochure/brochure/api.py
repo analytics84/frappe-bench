@@ -14,54 +14,6 @@ TEMPLATE_DIR = os.path.join(os.path.dirname(os.path.dirname(__file__)), "templat
 PDF_PAGE_LAYOUT_CSS = """
 <style>
 @page { size: A4; margin: 0; }
-/* Fix text squishing for ALL elements */
-body, p, td, th, div, span, h1, h2, h3, h4, h5, h6, strong, b, a { line-height: 1.4 !important; }
-/* Use padding to bypass the PDF engine's margin collapse bug */
-p, h1, h2, h3, h4, h5, h6 { 
-    margin-top: 8px !important; 
-    margin-bottom: 8px !important; 
-    padding-bottom: 4px !important; 
-}
-/* Specifically target adjacent headings (like FAQ's + the question) to force separation */
-h5 + h5, h1 + h2 { 
-    padding-top: 12px !important; 
-    margin-top: 12px !important; 
-}
-/* Prevent awkward page gaps and half-cut sections */
-table, tr, td, img, .container { page-break-inside: avoid !important; }
-.container { min-height: 297mm; }
-/* Imported portal templates own their page breaks and dimensions.  Do not
-   impose generic table sizing: it changes the original two-column layout. */
-.container img { max-width: 100%; height: auto; }
-/* Dompdf honoured the legacy colspan="5" widths; WeasyPrint needs this
-   explicit rule to preserve the source template's two equal FAQ columns. */
-.container > table > tbody > tr > td[colspan="5"] { width: 50% !important; box-sizing: border-box; }
-/* The original PDF has a consistent 20px inner frame on the information
-   pages. Dompdf honoured the portal's table padding; WeasyPrint does not,
-   so apply the equivalent inset directly to those tables. This preserves
-   the natural content flow and avoids an artificial blank gap above the
-   footer. */
-.container > table:not(:first-child) {
-  /* A4 is 595.28pt wide; retain a 15pt (20 CSS px) frame per side.
-     WeasyPrint does not support calc() in legacy table widths. */
-  width: 565.28pt !important;
-  margin-right: 15pt;
-  margin-left: 15pt;
-}
-/* Dompdf's table algorithm assigned different intrinsic widths to the AFL
-   portal layout. Keep this compatibility adjustment strictly scoped to the
-   AFL source template and its supplied reference PDF. */
-.brochure-template-afl .container > table:nth-of-type(2) > tbody > tr:first-child > td { height: 78pt; }
-.brochure-template-afl .container > table:nth-of-type(3) > tbody > tr:first-child > td { height: 102pt; }
-.brochure-template-afl .container > table:nth-of-type(4) > tbody > tr:first-child > td { height: 96pt; }
-.brochure-template-afl .container > table:nth-of-type(2) > tbody > tr:nth-child(3) > td[colspan="7"] {
-  width: 62% !important;
-  box-sizing: border-box;
-}
-.brochure-template-afl .container > table:nth-of-type(2) > tbody > tr:nth-child(3) > td[colspan="3"] {
-  width: 38% !important;
-  box-sizing: border-box;
-}
 </style>
 """
 
@@ -74,6 +26,43 @@ def local_asset_uri(*parts):
 def template_body_class(template_file):
 	"""A stable, safe class for renderer compatibility rules per legacy source."""
 	return f"brochure-template-{Path(template_file).stem.replace('_', '-')}"
+
+
+def render_legacy_template(template_file, context):
+	"""Render the original portal source with the same token contract as PHP.
+
+	The portal files intentionally use single-brace tokens such as
+	``{camp_dates}``, rather than Jinja syntax. Reading the source directly and
+	replacing only those known tokens keeps every inline font, spacing, table,
+	image, and page-break rule identical to the backed-up working portal.
+	"""
+	template_path = Path(TEMPLATE_DIR) / template_file
+	html = template_path.read_text(encoding="utf-8")
+	camp = context["camp"]
+	tokens = {
+		"{brochure_images_dir}": context["brochure_images_dir"],
+		"{camp_state}": escape(camp.state or ""),
+		"{camp_sports}": escape(context["sport_display_name"] or ""),
+		"{camp_suburb}": escape(camp.suburb or ""),
+		"{camp_dates}": str(context["camp_dates_html"]),
+		"{camp_season}": escape(camp.season or ""),
+		"{camp_year}": escape(str(camp.year or "")),
+		"{camp_venue_name}": escape(camp.venue_name or ""),
+		"{camp_venue_address}": str(context["venue_address_html"]),
+		"{sample_day}": str(context["sample_day_html"]),
+		"{time}": str(context["time_html"]),
+		"{camps_ability}": context["sport_abilities"],
+		"{camps_asc_overview}": context["sport_overview"],
+		"{previous_talents}": str(context["previous_talents_html"]),
+		"{information}": context["information_image_url"],
+	}
+	for token, value in tokens.items():
+		html = html.replace(token, str(value))
+
+	# The original portal resolved these relative font files from its own
+	# directory. WeasyPrint needs the matching Frappe file URIs instead.
+	html = html.replace("fonts/montserrat/", f"{context['brochure_fonts_dir']}/")
+	return html
 
 
 @frappe.whitelist()
@@ -438,7 +427,7 @@ def generate_brochure_pdf(brochure_name, output="preview"):
 	template_file = resolve_template(sport, bool(doc.is_partner))
 	context = build_context(doc)
 
-	html = frappe.get_template(f"asc_brochure/templates/brochures/{template_file}").render(context)
+	html = render_legacy_template(template_file, context)
 	html = html.replace("<body", f'<body class="{template_body_class(template_file)}"', 1)
 	html = html.replace("</head>", f"{PDF_PAGE_LAYOUT_CSS}</head>", 1)
 
