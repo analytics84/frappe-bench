@@ -1,0 +1,113 @@
+{
+ "charts": [],
+ "content": "[{\"type\": \"header\", \"data\": {\"text\": \"Academy Management\", \"level\": 4}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Franchise Branch\"}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Fee Plan\"}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Batch\"}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Enrollment\"}}, {\"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Trial Class\"}}]",
+ "creation": "2026-08-24 14:45:15.394713",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "hide_custom": 0,
+ "idx": 0,
+ "indicator_color": "green",
+ "is_hidden": 0,
+ "label": "Meridian Academies",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Franchise Branch",
+   "link_count": 0,
+   "link_to": "Franchise Branch",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Fee Plan",
+   "link_count": 0,
+   "link_to": "Fee Plan",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Batch",
+   "link_count": 0,
+   "link_to": "Batch",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Enrollment",
+   "link_count": 0,
+   "link_to": "Enrollment",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 0,
+   "label": "Trial Class",
+   "link_count": 0,
+   "link_to": "Trial Class",
+   "link_type": "DocType",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2026-08-24 14:48:07.172488",
+ "modified_by": "Administrator",
+ "module": "Meridian Academies",
+ "name": "Meridian Academies",
+ "number_cards": [],
+ "owner": "Administrator",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [],
+ "sequence_id": 0.0,
+ "shortcuts": [
+  {
+   "doc_view": "",
+   "icon": "dot-vertical",
+   "label": "Franchise Branch",
+   "link_to": "Franchise Branch",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "icon": "dot-vertical",
+   "label": "Fee Plan",
+   "link_to": "Fee Plan",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "icon": "dot-vertical",
+   "label": "Batch",
+   "link_to": "Batch",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "icon": "dot-vertical",
+   "label": "Enrollment",
+   "link_to": "Enrollment",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "icon": "dot-vertical",
+   "label": "Trial Class",
+   "link_to": "Trial Class",
+   "type": "DocType"
+  }
+ ],
+ "title": "Meridian Academies"
+}
